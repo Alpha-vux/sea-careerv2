@@ -1,72 +1,192 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Sea - Trợ lý định hướng nghề nghiệp dành cho học sinh lớp 12">
+
+  <meta name="theme-color" content="#1677c8">
+
   <title>Trò chuyện cùng Sea</title>
-  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Kết nối CSS -->
+  <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
+
+  <!-- HEADER -->
   <header class="topbar">
     <a class="brand" href="#" aria-label="Sea trang chủ">
       <span class="brand-icon">≈</span>
-      <span class="brand-name">sea<small>CAREER COMPANION</small></span>
+      <span class="brand-name">
+        sea
+        <small>CAREER COMPANION</small>
+      </span>
     </a>
-    <span class="top-note">Khám phá bản thân · Định hướng tương lai</span>
+
+    <span class="top-note">
+      Khám phá bản thân · Định hướng tương lai
+    </span>
   </header>
 
+  <!-- MAIN -->
   <main class="layout">
+
+    <!-- GIỚI THIỆU -->
     <section class="intro">
-      <div class="eyebrow">YOUR FUTURE STARTS HERE</div>
-      <h1>Trò chuyện<br>cùng <span>Sea.</span></h1>
-      <p>Mỗi người đều có một con đường riêng. Sea đồng hành cùng bạn khám phá sở thích, năng lực và tìm hiểu những hướng nghề nghiệp phù hợp.</p>
+
+      <div class="eyebrow">
+        YOUR FUTURE STARTS HERE
+      </div>
+
+      <h1>
+        Trò chuyện<br>
+        cùng <span>Sea.</span>
+      </h1>
+
+      <p>
+        Mỗi người đều có một con đường riêng.
+        Sea đồng hành cùng bạn khám phá sở thích,
+        năng lực và tìm hiểu những hướng nghề nghiệp phù hợp.
+      </p>
+
       <div class="trust-row">
         <span>✦ Khám phá sở thích</span>
         <span>✦ Tìm hiểu thế mạnh</span>
         <span>✦ Định hướng nghề nghiệp</span>
       </div>
+
       <div class="ocean-card">
         <div class="ocean-orb orb-one"></div>
         <div class="ocean-orb orb-two"></div>
-        <div class="ocean-copy"><strong>SEA</strong><small>Discover your future</small></div>
-      </div>
-      <div class="notice">
-        <strong>Lưu ý</strong>
-        Sea đưa ra gợi ý tham khảo phục vụ học tập, không thay thế tư vấn viên hoặc thông tin tuyển sinh chính thức. Bạn nên trao đổi thêm với gia đình và thầy cô.
-      </div>
-    </section>
 
-    <section class="chat-card" aria-label="Khung trò chuyện cùng Sea">
-      <div class="chat-head">
-        <div class="bot-avatar">≈</div>
-        <div class="bot-info"><strong>Sea</strong><small><span class="online-dot"></span> Trợ lý hướng nghiệp</small></div>
-        <button id="resetBtn" class="reset-btn" type="button">↻ Làm mới</button>
-      </div>
-
-      <div class="progress-wrap">
-        <div class="progress-label"><span id="stepLabel">Bước 1 / 5</span><span id="progressPercent">20%</span></div>
-        <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
-      </div>
-
-      <div id="messages" class="messages" aria-live="polite">
-        <div class="message bot">
-          <div class="bubble">Xin chào! Mình là <b>Sea</b> 🌊<br><br>Mình sẽ hỏi bạn một vài câu về sở thích, môn học và cách bạn muốn làm việc. Từ câu trả lời, mình sẽ gợi ý một số nhóm ngành để bạn tìm hiểu thêm.<br><br>Chúng ta bắt đầu nhé!</div>
-          <span class="time">Sea · Trợ lý hướng nghiệp</span>
+        <div class="ocean-copy">
+          <strong>SEA</strong>
+          <small>Discover your future</small>
         </div>
       </div>
 
+      <div class="notice">
+        <strong>Lưu ý</strong>
+        Sea đưa ra gợi ý tham khảo phục vụ học tập,
+        không thay thế tư vấn viên hoặc thông tin tuyển sinh
+        chính thức. Bạn nên trao đổi thêm với gia đình và thầy cô.
+      </div>
+
+    </section>
+
+    <!-- KHUNG CHATBOT -->
+    <section class="chat-card" aria-label="Khung trò chuyện cùng Sea">
+
+      <!-- CHAT HEADER -->
+      <div class="chat-head">
+
+        <div class="bot-avatar">≈</div>
+
+        <div class="bot-info">
+          <strong>Sea</strong>
+          <small>
+            <span class="online-dot"></span>
+            Trợ lý hướng nghiệp
+          </small>
+        </div>
+
+        <button
+          id="resetBtn"
+          class="reset-btn"
+          type="button">
+          ↻ Làm mới
+        </button>
+
+      </div>
+
+      <!-- THANH TIẾN TRÌNH -->
+      <div class="progress-wrap">
+
+        <div class="progress-label">
+          <span id="stepLabel">Bước 1 / 5</span>
+          <span id="progressPercent">0%</span>
+        </div>
+
+        <div class="progress-track">
+          <div
+            id="progressBar"
+            class="progress-bar">
+          </div>
+        </div>
+
+      </div>
+
+      <!-- NỘI DUNG TIN NHẮN -->
+      <div
+        id="messages"
+        class="messages"
+        aria-live="polite">
+
+        <div class="message bot">
+
+          <div class="bubble">
+            Xin chào! Mình là <b>Sea</b> 🌊
+            <br><br>
+
+            Mình sẽ hỏi bạn một vài câu về sở thích,
+            môn học và cách bạn muốn làm việc.
+
+            Từ câu trả lời, mình sẽ gợi ý một số nhóm
+            ngành để bạn tìm hiểu thêm.
+
+            <br><br>
+            Chúng ta bắt đầu nhé!
+          </div>
+
+          <span class="time">
+            Sea · Trợ lý hướng nghiệp
+          </span>
+
+        </div>
+
+      </div>
+
+      <!-- CÁC NÚT LỰA CHỌN -->
       <div id="choices" class="choices"></div>
 
+      <!-- Ô NHẬP TIN NHẮN -->
       <form id="chatForm" class="composer">
-        <input id="userInput" type="text" placeholder="Nhắn tin cho Sea..." autocomplete="off" aria-label="Nhập câu trả lời">
-        <button type="submit" aria-label="Gửi tin nhắn">↑</button>
+
+        <input
+          id="userInput"
+          type="text"
+          placeholder="Nhắn tin cho Sea..."
+          autocomplete="off"
+          aria-label="Nhập câu trả lời">
+
+        <button
+          type="submit"
+          aria-label="Gửi tin nhắn">
+          ↑
+        </button>
+
       </form>
-      <div class="chat-foot">Sea luôn sẵn sàng đồng hành cùng bạn. Không nhập thông tin cá nhân nhạy cảm.</div>
+
+      <div class="chat-foot">
+        Sea luôn sẵn sàng đồng hành cùng bạn.
+        Không nhập thông tin cá nhân nhạy cảm.
+      </div>
+
     </section>
+
   </main>
 
-  <footer>© 2026 Sea · Sản phẩm học tập môn Tin học 12 – Chương 9</footer>
-  <script src="js/app.js"></script>
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Sea · Sản phẩm học tập môn Tin học 12 – Chương 9
+  </footer>
+
+  <!-- KẾT NỐI JAVASCRIPT -->
+  <script src="./app.js" defer></script>
+
 </body>
 </html>
