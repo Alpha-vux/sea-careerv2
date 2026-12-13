@@ -1,0 +1,18 @@
+SEA - WEBSITE HUONG NGHIEP
+
+Cau truc:
+- index.html
+- css/style.css
+- js/app.js
+
+Cach dua len GitHub Pages:
+1. Tai len cac tep va thu muc dung cau truc nhu tren vao repository.
+2. Vao Settings > Pages.
+3. Chon Deploy from a branch.
+4. Chon branch main va folder /(root), sau do Save.
+5. Cho GitHub build xong va mo link Pages.
+
+Luu y:
+- Day la chatbot mo phong bang JavaScript co san, chua ket noi mo hinh AI that.
+- GitHub Pages chi chay HTML/CSS/JavaScript phia trinh duyet, khong chay server.js.
+- Khong dua API key hoac tep .env len repository.
